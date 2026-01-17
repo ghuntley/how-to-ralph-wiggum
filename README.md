@@ -182,7 +182,7 @@ Ralph's effectiveness comes from how much you trust it do the right thing (event
 
 ### 🚦 Move Outside the Loop
 
-To get the most out of Ralph, you need to get out of his way. Ralph should be doing _all_ of the work, including decided which planned work to implement next and how to implement it. Your job is now to sit on the loop, not in it - to engineer the setup and environment that will allow Ralph to succeed.
+To get the most out of Ralph, you need to get out of his way. Ralph should be doing _all_ of the work, including deciding which planned work to implement next and how to implement it. Your job is now to sit on the loop, not in it - to engineer the setup and environment that will allow Ralph to succeed.
 
 _Observe and course correct_ – especially early on, sit and watch. What patterns emerge? Where does Ralph go wrong? What signs does he need? The prompts you start with won't be the prompts you end with - they evolve through observed failure patterns.
 
